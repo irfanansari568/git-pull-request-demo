@@ -1,2 +1,2 @@
 def welcome_user(name):
-    return f"Welcome, {name}!"
+    return f"Hello, Welcome {name}!"
